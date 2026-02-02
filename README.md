@@ -43,8 +43,11 @@ NOTE: Most microcontrollers cant reliably connect to WPA3 networks, needs to con
 1. Flash micropython firmware onto microcontroller. Code is originally written for raspberry pi pico 2w, other controllers might have different network APIs and might need some minor code modifications.
 2. Copy boot.py and main.py into the microcontroller.
 3. Depending on how you wired the components, you might need to edit the GPIO pin variables in the code.
+
    | On boot.py turn on the gpio pin thats connected to the enable pin of the logic level shifter.
+
    | On main.py instantiate the neopixel object with the pin that drives the data line.
+
 5. Create a secrets.py file and add variables for your ssid and wifi password (recommended), or add the variables directly into main.py.
 6. To ensure the frontend can always reach the backend, set a static ip address for the microcontroller. 
     
