@@ -28,9 +28,12 @@ NOTE: DO NOT deploy this to the public internet, this is meant to work on local 
 
 1. Change the IP address on app.tsx to the IP address of your microcontroller.
 2. To deploy the application you have several options:
+
    a. Use the provided dockerfile file to build an image and execute it. Map whichever port on your machine you want to expose to port 80 on the container.
+
    b. Use the deploy.sh bash script I provided. This was originally written to deploy the app to raspberry pi 5 using a headless setup. It constructs the image, sends it to the device, then ssh into the device and
       runs it. It builds the image for ARM64 architecture, so only works when deploying to ARM64 device.
+
    c. Use another deployment method of your choice.
 
 Backend:
