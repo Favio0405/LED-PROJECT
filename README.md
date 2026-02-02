@@ -4,6 +4,7 @@ Controls any neopixel led strip. User can change the color, brightness, turn the
 SETUP:
 
 Physical: 
+
 NOTE: In my case both the led strip and the microcontroller required 5 volts. If they require different voltages you will need different power supplies for each.
 
 1. To set this up you will need a 5V power supply, a neopixel addressable led strip, a microcontroller, and a logic level shifter if the microcontroller outputs a 3v signal and the strip expects 5v (Most common case)
